@@ -18,3 +18,4 @@ data/processed/
 *.html
 *.parquet
 *.zip
+third_party/backtrader/
