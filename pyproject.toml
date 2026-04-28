@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crypto-backtrader-lab"
+version = "0.1.0"
+description = "Local cryptocurrency research and backtesting lab built on Backtrader."
+requires-python = ">=3.10"
+readme = "README.md"
+authors = [{ name = "Crypto Backtrader Lab" }]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

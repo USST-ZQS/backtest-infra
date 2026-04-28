@@ -1,0 +1,55 @@
+strategies:
+  sma_cross:
+    class: SMACrossStrategy
+    params:
+      fast_period: 20
+      slow_period: 60
+      stake_pct: 0.2
+  rsi_mean_reversion:
+    class: RSIMeanReversionStrategy
+    params:
+      rsi_period: 14
+      oversold: 30
+      overbought: 70
+      stake_pct: 0.2
+  breakout:
+    class: BreakoutStrategy
+    params:
+      lookback: 48
+      exit_lookback: 24
+      stake_pct: 0.2
+  funding_filter:
+    class: FundingFilterStrategy
+    params:
+      funding_threshold: 0.0001
+      fast_period: 20
+      slow_period: 60
+      stake_pct: 0.2
+  multi_factor:
+    class: MultiFactorStrategy
+    params:
+      buy_threshold: 1.0
+      sell_threshold: -1.0
+      stake_pct: 0.2
+  bollinger_mean_reversion:
+    class: BollingerMeanReversionStrategy
+    params:
+      period: 20
+      devfactor: 2.0
+      exit_midline: true
+      stake_pct: 0.2
+  atr_trend_breakout:
+    class: ATRTrendBreakoutStrategy
+    params:
+      lookback: 50
+      atr_period: 14
+      atr_mult: 3.0
+      stake_pct: 0.2
+  crypto_rotation:
+    class: CryptoRotationStrategy
+    params:
+      lookback_momentum: 24
+      top_n: 2
+      rebalance_interval: 24
+      max_position_pct: 0.2
+      funding_filter_enabled: true

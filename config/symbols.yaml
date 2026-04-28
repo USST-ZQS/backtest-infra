@@ -1,0 +1,28 @@
+exchanges:
+  binance:
+    futures_um:
+      symbols:
+        - BNBUSDT
+        - BTCUSDT
+        - ETHUSDT
+        - SOLUSDT
+        - XRPUSDT
+      intervals:
+        - 1m
+        - 5m
+        - 15m
+        - 1h
+        - 4h
+        - 1d
+  okx:
+    futures:
+      symbols: []
+      intervals: [1m, 5m, 15m, 1h, 4h, 1d]
+  bybit:
+    futures:
+      symbols: []
+      intervals: [1m, 5m, 15m, 1h, 4h, 1d]
+  hyperliquid:
+    perp:
+      symbols: []
+      intervals: [1m, 5m, 15m, 1h, 4h, 1d]

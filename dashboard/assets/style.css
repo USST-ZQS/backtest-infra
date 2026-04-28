@@ -1,0 +1,136 @@
+:root {
+  --cbt-primary: #2563eb;
+  --cbt-primary-dark: #1d4ed8;
+  --cbt-surface: #ffffff;
+  --cbt-muted: #64748b;
+  --cbt-border: #e5e7eb;
+  --cbt-good: #059669;
+  --cbt-bad: #dc2626;
+  --cbt-warn: #d97706;
+}
+
+.block-container {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+h1, h2, h3 {
+  letter-spacing: 0;
+}
+
+.cbt-hero {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #2563eb 100%);
+  color: white;
+  padding: 28px 32px;
+  border-radius: 8px;
+  margin-bottom: 22px;
+}
+
+.cbt-hero h1 {
+  color: white;
+  font-size: 34px;
+  line-height: 1.2;
+  margin: 0 0 10px;
+}
+
+.cbt-hero p {
+  color: #dbeafe;
+  margin: 0;
+  font-size: 15px;
+}
+
+.cbt-card {
+  background: var(--cbt-surface);
+  border: 1px solid var(--cbt-border);
+  border-radius: 8px;
+  padding: 18px 18px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  margin-bottom: 14px;
+}
+
+.cbt-metric-card {
+  background: var(--cbt-surface);
+  border: 1px solid var(--cbt-border);
+  border-radius: 8px;
+  padding: 16px 18px;
+  min-height: 96px;
+}
+
+.cbt-metric-label {
+  color: var(--cbt-muted);
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.cbt-metric-value {
+  color: #0f172a;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.cbt-metric-help {
+  color: var(--cbt-muted);
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.cbt-status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid var(--cbt-border);
+}
+
+.cbt-status-ok {
+  color: var(--cbt-good);
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+}
+
+.cbt-status-warn {
+  color: var(--cbt-warn);
+  background: #fffbeb;
+  border-color: #fde68a;
+}
+
+.cbt-status-bad {
+  color: var(--cbt-bad);
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.cbt-divider {
+  height: 1px;
+  background: var(--cbt-border);
+  margin: 18px 0;
+}
+
+.cbt-note {
+  border-left: 4px solid var(--cbt-primary);
+  background: #eff6ff;
+  color: #1e3a8a;
+  padding: 12px 14px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+section[data-testid="stSidebar"] {
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+}
+
+.stDownloadButton button,
+.stButton button {
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+div[data-testid="stMetric"] {
+  background: var(--cbt-surface);
+  border: 1px solid var(--cbt-border);
+  border-radius: 8px;
+  padding: 14px 16px;
+}

@@ -1,0 +1,64 @@
+project:
+  name: crypto_backtrader_lab
+  timezone: UTC
+
+data:
+  root: data/processed
+  exchange: binance
+  market: futures_um
+  interval: 1h
+
+backtest:
+  initial_cash: 100000
+  commission: 0.0005
+  slippage: 0.0002
+  slippage_mode: fixed_pct
+  benchmark: buy_and_hold
+  leverage: 1.0
+  margin_mode: cross
+  liquidation_enabled: false
+
+risk:
+  max_position_pct: 0.2
+  max_total_exposure: 1.0
+  max_leverage: 1.0
+  max_drawdown_stop: 0.2
+  daily_loss_stop: 0.03
+  max_consecutive_losses: 5
+  min_order_interval: 0
+  allow_short: false
+  allow_pyramiding: false
+  allow_reversal: false
+  stop_loss_pct: 0.0
+  take_profit_pct: 0.0
+  trailing_stop_pct: 0.0
+  max_symbol_exposure: 0.2
+  max_total_notional:
+  max_funding_rate_abs:
+  max_turnover_per_day:
+  max_trades_per_day:
+  cooldown_bars_after_loss: 0
+  allow_reversal: false
+
+fees:
+  binance:
+    futures_um:
+      taker_fee: 0.0005
+      maker_fee: 0.0002
+  okx:
+    futures:
+      taker_fee: 0.0005
+      maker_fee: 0.0002
+  bybit:
+    futures:
+      taker_fee: 0.00055
+      maker_fee: 0.0002
+  hyperliquid:
+    perp:
+      taker_fee: 0.00045
+      maker_fee: 0.00015
+
+dashboard:
+  default_symbol: BTCUSDT
+  default_interval: 1h
+  max_rows_display: 5000

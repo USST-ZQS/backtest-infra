@@ -1,0 +1,67 @@
+binance:
+  spot:
+    maker_fee: 0.001
+    taker_fee: 0.001
+    funding_interval_hours: 0
+    default_leverage: 1
+    max_leverage: 1
+    maintenance_margin_rate: 0.0
+  futures_um:
+    maker_fee: 0.0002
+    taker_fee: 0.0005
+    funding_interval_hours: 8
+    default_leverage: 1
+    max_leverage: 20
+    maintenance_margin_rate: 0.005
+  futures_cm:
+    maker_fee: 0.0002
+    taker_fee: 0.0005
+    funding_interval_hours: 8
+    default_leverage: 1
+    max_leverage: 20
+    maintenance_margin_rate: 0.005
+  delivery:
+    maker_fee: 0.0002
+    taker_fee: 0.0005
+    funding_interval_hours: 0
+    default_leverage: 1
+    max_leverage: 20
+    maintenance_margin_rate: 0.005
+okx:
+  spot:
+    maker_fee: 0.001
+    taker_fee: 0.001
+    funding_interval_hours: 0
+    default_leverage: 1
+    max_leverage: 1
+    maintenance_margin_rate: 0.0
+  futures_um:
+    maker_fee: 0.0002
+    taker_fee: 0.0005
+    funding_interval_hours: 8
+    default_leverage: 1
+    max_leverage: 20
+    maintenance_margin_rate: 0.005
+bybit:
+  spot:
+    maker_fee: 0.001
+    taker_fee: 0.001
+    funding_interval_hours: 0
+    default_leverage: 1
+    max_leverage: 1
+    maintenance_margin_rate: 0.0
+  futures_um:
+    maker_fee: 0.0002
+    taker_fee: 0.00055
+    funding_interval_hours: 8
+    default_leverage: 1
+    max_leverage: 20
+    maintenance_margin_rate: 0.005
+hyperliquid:
+  perp:
+    maker_fee: 0.00015
+    taker_fee: 0.00045
+    funding_interval_hours: 1
+    default_leverage: 1
+    max_leverage: 20
+    maintenance_margin_rate: 0.005
